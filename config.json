@@ -1,0 +1,7 @@
+{
+    "max_threads": 100,
+    "timeout": 2,
+    "key": "<123456789>",
+    "ports": "80,443",
+    "file_url": "http://example.com/payload"
+}
